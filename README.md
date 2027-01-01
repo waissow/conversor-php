@@ -49,4 +49,4 @@ MIT — pode usar, estudar e adaptar.
 
 ---
 
-[Walysson Lima](https://github.com/waissow) · Fortaleza/CE · Engenharia de IA & Química
+[Walysson Lima](https://github.com/waissow) · Caxias/MA · Engenharia de IA & Química
